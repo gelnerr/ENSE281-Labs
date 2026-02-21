@@ -1,0 +1,28 @@
+[
+    {
+        "id":1,
+        "creator":"Glen",
+        "text":"This is a Note!",
+        "upvotes":["Glen","RichBrian","Vansh"],
+        "downvotes":[],
+        "timeCreated":"2026-02-14"
+    },
+
+    {
+        "id":2,
+        "creator":"Vansh",
+        "text":"This is also a Note!",
+        "upvotes":["Glen","Vansh"],
+        "downvotes":["RichBrian"],
+        "timeCreated":"2026-02-15"
+    },
+
+    {
+        "id":3,
+        "creator":"RichBrian",
+        "text":"Woah! A third note?!?!",
+        "upvotes":["Glen","RichBrian"],
+        "downvotes":["Vansh"],
+        "timeCreated":"2026-02-16"
+    }
+]

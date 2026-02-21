@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ToDo List</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/style.css">
+
+</head>
+
+<body>
+    <h1 class="text-center mb-3">Note-Vote</h1>
+    <article class="mx-auto my-3 container-sm" id="accordion">
+        <div class="bd-heading sticky-xl-top align-self-start mt-5 mb-3 mt-xl-0 mb-xl-2 shadow">
+            <div>
+                <div class="bd-example-snippet bd-code-snippet">
+                    <div class="bd-example m-0 border-0">
+                        <div class="accordion" id="accordionExample">
+                            <div class="accordion-item">
+                                <h4 class="accordion-header">
+                                    <button class="accordion-button" type="button" data-bs-toggle="collapse"
+                                        data-bs-target="#collapseOne" aria-expanded="true" aria-controls="collapseOne">
+                                        Log in
+                                    </button>
+                                </h4>
+                                <div id="collapseOne" class="accordion-collapse collapse show"
+                                    data-bs-parent="#accordionExample" style="">
+                                    <div class="accordion-body text-center">
+                                        <h1>Log in</h1>
+                                        <div class="bd-example m-0 border-0">
+                                            <form action="todo.html" class="mx-auto" style="max-width: 400px;">
+                                                <div class="mb-3">
+                                                    <label for="exampleInputEmail1" class="form-label">Email
+                                                        address</label>
+                                                    <input placeholder="Email Address" type="email" class="form-control" id="exampleInputEmail1">
+                                                </div>
+
+                                                <div class="mb-3">
+                                                    <label for="exampleInputPassword1"
+                                                        class="form-label">Password</label>
+                                                    <input placeholder="Password" type="password" class="form-control"
+                                                        id="exampleInputPassword1">
+                                                </div>
+
+                                                <button type="submit" class="btn btn-primary w-50"><h4>Log In</h4></button>
+                                            </form>
+                                        </div>
+
+                                        <br>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="accordion-item">
+                                <h4 class="accordion-header">
+                                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                        data-bs-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">
+                                        Sign Up
+                                    </button>
+                                </h4>
+                                <div id="collapseTwo" class="accordion-collapse collapse"
+                                    data-bs-parent="#accordionExample" style="">
+                                    <div class="accordion-body text-center">
+                                        <h1>Sign Up</h1>
+                                        <div class="bd-example m-0 border-0">
+                                            <form action = "todo.html" class="mx-auto" style="max-width: 400px;">
+                                                <div class="mb-3">
+                                                    <label for="exampleInputEmail1" class="form-label">Email
+                                                        Address</label>
+                                                    <input placeholder="Email Address" type="email" class="form-control" id="exampleInputEmail1">
+                                                </div>
+
+                                                <div class="mb-3">
+                                                    <label for="exampleInputPassword1"
+                                                        class="form-label">Password</label>
+                                                    <input placeholder="Password" type="password" class="form-control"
+                                                        id="exampleInputPassword1">
+                                                </div>
+
+                                                <div class="mb-3">
+                                                    <label for="exampleInputPassword1"
+                                                        class="form-label">Invite Code</label>
+                                                    <input placeholder="Invite Code" type="password" class="form-control"
+                                                        id="exampleInputPassword1">
+                                                </div>
+
+                                                <button type="submit" class="btn btn-primary w-50"><h4>Sign Up</h4></button>
+                                            </form>
+                                        </div>
+
+                                        <br>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+    </article>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.min.js"></script>
+</body>
+
+</html>
