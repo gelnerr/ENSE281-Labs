@@ -1,0 +1,14 @@
+[
+  {
+    "email": "a@a.a",
+    "password": "aPassword"
+  },
+  {
+    "email": "admin@notadmin.a",
+    "password": "6767676767"
+  },
+  {
+    "email": "glen@wut.a",
+    "password": "secretpasswordlololol"
+  } 
+]
